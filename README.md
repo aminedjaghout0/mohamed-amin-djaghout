@@ -15,7 +15,7 @@
 | Project | Description | Stack |
 |---------|-------------|-------|
 | **[Student Performance Analysis](https://github.com/aminedjaghout0/student-performance-analysis)** | Predicting student final grades with ML — cleaning, EDA, model comparison & Streamlit dashboard | Python, pandas, scikit-learn |
-| **[Expense Tracker API](https://github.com/aminedjaghout0/expense-tracker-api)** | RESTful API for personal finance management — JWT authentication, MySQL, Swagger docs, automated tests | Java 21, Spring Boot 3, MySQL |
+| **[Maw3idi](https://github.com/aminedjaghout0/maw3idi)** | 📅 Appointment & booking platform for local businesses — multi-tenant SaaS with JWT auth, double-booking prevention, Swagger & Docker | Java 21, Spring Boot 3, MySQL |
 
 ---
 
