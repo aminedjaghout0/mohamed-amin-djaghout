@@ -14,7 +14,7 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **[MuleRun AI](https://github.com/aminedjaghout0)** | Delivery management application (university project) | Java, Spring Boot, JavaFX, MySQL |
+| **[Student Performance Analysis](https://github.com/aminedjaghout0/student-performance-analysis)** | Predicting student final grades with ML — cleaning, EDA, model comparison & Streamlit dashboard | Python, pandas, scikit-learn |
 | **[Expense Tracker API](https://github.com/aminedjaghout0/expense-tracker-api)** | RESTful API for personal finance management — JWT authentication, MySQL, Swagger docs, automated tests | Java 21, Spring Boot 3, MySQL |
 
 ---
